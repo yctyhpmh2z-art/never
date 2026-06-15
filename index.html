@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мой сайт</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #1e1e1e;
+            margin: 0;
+            color:white;
+        
+        }
+        /* Меню */  
+        .menu {
+            background-color: #111;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+        .menu a {
+            color: white;
+            text-decoration: none;
+        }
+        .menu a:hover {
+            text-decoration: underline;
+            margin-top: 100px;
+        }
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 10px;
+            background:#00bfff;
+            color: white;
+            cursor: pointer;
+        }
+        </style>
+        </head>
+<body>
+    <div class="menu">
+        <a href="#">Главная</a>
+        <a href="#">О нас</a>
+        <a href="#">Контакты</a>
+    </div>
+    <div style="padding: 20px;">
+        <h1>Добро пожаловать на мой сайт!</h1>
+        <p>Здесь вы найдете много интересной информации.</p>
+        <button onclick="alert('Спасибо за посещение!')">Нажми меня</button>
+    </div>
+</body>
+</html>
